@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One-Button Fishing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>One-Button Fishing</h1>
+<p class="lead">A rhythm game where the only control is one button. Press in time with the music when a ring reaches the float, and land the fish. Made in Godot 4.3, exported to WebAssembly, runs in this browser tab.</p>
+<a class="play" href="play/index.html">Play in the browser</a>
+<p>Controls: Space, Enter, a mouse click, a tap on a touch screen, or gamepad button A. In the menu, tap to pick a song and hold to cast. Turn the sound on: the bites follow the music.</p>
+
+<h2>Screenshots</h2>
+<div class="grid">
+<img src="shots/menu.png" alt="Menu with three songs">
+<img src="shots/play_00.png" alt="Bite rings closing on the float">
+<img src="shots/play_01.png" alt="A caught fish jumps out of the water">
+<img src="shots/results.png" alt="Results screen">
+</div>
+<p>The screenshots are from the real game running (native Godot build on Linux, software rendering), with the built-in bot pressing the button.</p>
+
+<h2>How it plays</h2>
+<div class="card">
+<ul>
+<li>Three original songs: Still Water (Easy, 88 BPM), Lantern Dock (Normal, 104 BPM), Storm Reel (Hard, 124 BPM).</li>
+<li>Every bite is a note in the melody. A press within 50 ms of the note is Perfect, within 110 ms is Good, otherwise it is a Miss.</li>
+<li>Each fish is a run of 4 to 6 bites. A small fish lets you miss once, a big fish twice. Three presses far from any bite snap the line.</li>
+<li>Every 8 hits in a row raise the score multiplier, up to x4. Best scores stay in this browser.</li>
+</ul>
+</div>
+
+<h2>Made for a game jam</h2>
+<p>Theme, time box and what was cut: <a href="jam.html">the jam page</a>.</p>
+
+<footer>Music, art and code are original and made for this game. Source and tests: see the repository README.</footer>
+</main>
+</body>
+</html>

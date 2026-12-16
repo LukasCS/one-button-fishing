@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One-Button Fishing - game jam</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Game jam notes</h1>
+<p class="lead">One-Button Fishing was made as a solo game jam entry with a self-set theme and time box. It was not entered in an organised jam event.</p>
+
+<h2>Theme</h2>
+<div class="card"><p><strong>"Only one button."</strong> Every action in the game, menu included, uses a single button: tap to change the song, hold to cast, press on the beat to reel.</p></div>
+
+<h2>Time box</h2>
+<div class="card">
+<p>48 hours, starting 16 December 2026. Rules for the jam: everything made inside the time box, free tools only (Godot 4.3, Python with numpy, ffmpeg), no bought or downloaded art, music or sounds. All music is synthesized by <code>tools/make_music.py</code>; all art is drawn by code at run time.</p>
+</div>
+
+<h2>What was cut</h2>
+<div class="card">
+<table>
+<tr><th>Idea</th><th>Why it was cut</th></tr>
+<tr><td>Audio latency calibration screen</td><td>Needs a tap-along test screen and a saved offset; the game uses the audio clock where the engine gives one and the system timer otherwise.</td></tr>
+<tr><td>Hold notes (keep the button down while the fish runs)</td><td>A second note type doubled the testing work for the time box.</td></tr>
+<tr><td>Online leaderboard</td><td>Needs a server; the game must run as a static page with no server. Best scores stay in the browser instead.</td></tr>
+<tr><td>Drawn fish species</td><td>Eight species share one silhouette with different colours.</td></tr>
+<tr><td>More songs and a song editor</td><td>Three songs fit the time box; <code>songs/songs.json</code> already allows more.</td></tr>
+</table>
+</div>
+
+<p><a href="index.html">Back to the game page</a></p>
+</main>
+</body>
+</html>
