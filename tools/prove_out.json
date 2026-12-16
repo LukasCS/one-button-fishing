@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-16",
+ "godot": "4.3.stable.official.77dcf97d8",
+ "python": "3.13.18",
+ "machine": "Linux x86_64",
+ "tests": "10 passed, 0 failed",
+ "bot_seconds": 496.4,
+ "bot": [
+  {
+   "song": "still_water",
+   "jitter_ms": 0,
+   "caught": 42,
+   "fish": 42,
+   "accuracy": 1.0
+  },
+  {
+   "song": "still_water",
+   "jitter_ms": 30,
+   "caught": 42,
+   "fish": 42,
+   "accuracy": 1.0
+  },
+  {
+   "song": "still_water",
+   "jitter_ms": 60,
+   "caught": 42,
+   "fish": 42,
+   "accuracy": 0.9357
+  },
+  {
+   "song": "still_water",
+   "jitter_ms": 100,
+   "caught": 42,
+   "fish": 42,
+   "accuracy": 0.8333
+  },
+  {
+   "song": "still_water",
+   "jitter_ms": 150,
+   "caught": 31,
+   "fish": 42,
+   "accuracy": 0.6155
+  },
+  {
+   "song": "still_water",
+   "jitter_ms": 250,
+   "caught": 11,
+   "fish": 42,
+   "accuracy": 0.4084
+  },
+  {
+   "song": "lantern_dock",
+   "jitter_ms": 0,
+   "caught": 57,
+   "fish": 57,
+   "accuracy": 1.0
+  },
+  {
+   "song": "lantern_dock",
+   "jitter_ms": 30,
+   "caught": 57,
+   "fish": 57,
+   "accuracy": 1.0
+  },
+  {
+   "song": "lantern_dock",
+   "jitter_ms": 60,
+   "caught": 57,
+   "fish": 57,
+   "accuracy": 0.9417
+  },
+  {
+   "song": "lantern_dock",
+   "jitter_ms": 100,
+   "caught": 57,
+   "fish": 57,
+   "accuracy": 0.8167
+  },
+  {
+   "song": "lantern_dock",
+   "jitter_ms": 150,
+   "caught": 31,
+   "fish": 57,
+   "accuracy": 0.5722
+  },
+  {
+   "song": "lantern_dock",
+   "jitter_ms": 250,
+   "caught": 13,
+   "fish": 57,
+   "accuracy": 0.3778
+  },
+  {
+   "song": "storm_reel",
+   "jitter_ms": 0,
+   "caught": 69,
+   "fish": 69,
+   "accuracy": 1.0
+  },
+  {
+   "song": "storm_reel",
+   "jitter_ms": 30,
+   "caught": 69,
+   "fish": 69,
+   "accuracy": 1.0
+  },
+  {
+   "song": "storm_reel",
+   "jitter_ms": 60,
+   "caught": 69,
+   "fish": 69,
+   "accuracy": 0.9419
+  },
+  {
+   "song": "storm_reel",
+   "jitter_ms": 100,
+   "caught": 69,
+   "fish": 69,
+   "accuracy": 0.8152
+  },
+  {
+   "song": "storm_reel",
+   "jitter_ms": 150,
+   "caught": 50,
+   "fish": 69,
+   "accuracy": 0.57
+  },
+  {
+   "song": "storm_reel",
+   "jitter_ms": 250,
+   "caught": 26,
+   "fish": 69,
+   "accuracy": 0.4214
+  }
+ ],
+ "wasm_bytes": 35376909,
+ "wasm_gzip_bytes": 7975981,
+ "pck_bytes": 902016,
+ "play_folder_bytes": 36661845
+}
