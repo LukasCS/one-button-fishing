@@ -123,3 +123,13 @@ shots/          screenshots of the real game
 ```
 
 Everything here is original: code, music and art were made for this game. No downloaded assets.
+
+## Screenshots
+
+![Menu](shots/menu.png)
+
+![Play 00](shots/play_00.png)
+
+![Play 01](shots/play_01.png)
+
+![Play 02](shots/play_02.png)
